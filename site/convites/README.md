@@ -51,3 +51,4 @@ Envie a pasta do convite para `public_html/convites/` (Gerenciador de Arquivos o
 | Pasta | Aniversariante | Evento | Status |
 |---|---|---|---|
 | `2027-02-06-kimberly-sophia` | Kimberly Sophia — 15 anos (Baile de Inverno) | 06/02/2027 20h, Le Partie Eventos | pronto (RSVP pela Assessoria VIP) |
+| `2027-01-25-the-bridal-experience` | Castelucci Beauty Concept — The Bridal Experience (evento, sem vídeo de abertura; vídeo no botão "Saiba mais") | 25/01/2027 18h30 | prévia (RSVP pela Assessoria VIP) |
